@@ -1,0 +1,166 @@
+#florBtn {
+    display: block;
+    margin: 20px auto 0 auto; 
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.2em;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ffeb3b, #ffc107); /* Amarillo brillante */
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.5);
+}
+
+#florBtn:hover {
+    transform: scale(1.1) rotate(-2deg);
+    background: linear-gradient(135deg, #ffc107, #ffeb3b);
+    box-shadow: 0 8px 20px rgba(255, 193, 7, 0.7);
+}
+
+#galeriaBtn {
+    display: block;
+    margin: 20px auto 0 auto; 
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.2em;
+    cursor: pointer;
+    background: linear-gradient(135deg, #66ccff, #3366ff);
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(51, 102, 255, 0.5);
+}
+
+#galeriaBtn:hover {
+    transform: scale(1.1) rotate(-2deg);
+    background: linear-gradient(135deg, #3366ff, #66ccff);
+    box-shadow: 0 8px 20px rgba(51, 102, 255, 0.7);
+}
+
+#cartaBtn {
+    display: block;
+    margin: 20px auto 0 auto; 
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.2em;
+    cursor: pointer;
+    background: linear-gradient(135deg, #ff99cc, #ff3366);
+    color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 51, 102, 0.5);
+}
+
+#cartaBtn:hover {
+    transform: scale(1.1) rotate(-2deg);
+    background: linear-gradient(135deg, #ff3366, #ff99cc);
+    box-shadow: 0 8px 20px rgba(255, 51, 102, 0.7);
+}
+
+#universoBtn {
+    display: block;
+    margin: 20px auto 0 auto; 
+    padding: 15px 25px;
+    border: none;
+    border-radius: 20px;
+    font-size: 1.2em;
+    cursor: pointer;
+    background: #ff3366;
+    color: white;
+    transition: 0.3s;
+}
+#universoBtn:hover {
+    transform: scale(1.1);
+    background: #ff6699;
+}
+
+
+/* Reset básico */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+    font-family: "Poppins", sans-serif;
+    height: 100vh; display:flex; justify-content:center; align-items:center;
+    overflow:hidden; position:relative; color:white;
+}
+
+.background {
+    position: fixed; width: 100%; height: 100%;
+    background: url('../assets/img/loida.png') no-repeat center center;
+    background-size: cover; z-index: 0; filter: brightness(0.7);
+}
+
+.container {
+    text-align:center; 
+    z-index: 10; 
+    backdrop-filter: blur(12px);
+    padding:50px; border-radius:25px; background: rgba(255,255,255,0.15);
+    box-shadow:0 0 30px rgba(0,0,0,0.3);
+}
+
+h1 { font-family:'Great Vibes', cursive; font-size:4em; text-shadow:3px 3px 15px rgba(0,0,0,0.5); }
+
+#contador, #diasImportantes {
+    position: relative;
+    z-index: 10;
+    background: rgba(0,0,0,0.3);
+    padding: 15px 25px;
+    border-radius: 20px;
+    display: inline-block;
+    text-align: center;
+    animation: heartbeatGlow 2s infinite;
+}
+
+/* Latido + brillo */
+@keyframes heartbeatGlow {
+    0%, 100% {
+        transform: scale(1);
+        text-shadow: 0 0 10px #ff6699, 0 0 20px #ff3366;
+    }
+    50% {
+        transform: scale(1.1);
+        text-shadow: 0 0 20px #ff99cc, 0 0 40px #ff3366;
+    }
+}
+
+/* Colores por tipo de elemento */
+.heart { color: #ff0000; }       /* Rojo */
+.petal { color: #ff66cc; }       /* Rosa */
+.confetti { color: #ffcc00; }    /* Amarillo */
+.particle { color: #ffffff; }    /* Blanco */
+
+/* Todos los elementos flotantes */
+.heart, .petal, .confetti, .particle {
+    position:absolute;
+    z-index:3;
+    pointer-events:none;
+    opacity:0.8;
+}
+
+/* Animación flotante vertical con rotación y movimiento horizontal aleatorio */
+@keyframes floatUpRandom {
+    0% {
+        transform: translateY(100vh) translateX(0px) rotate(0deg) scale(0.5);
+        opacity: 1;
+    }
+    50% {
+        transform: translateY(50vh) translateX(20px) rotate(180deg) scale(1);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-100vh) translateX(-15px) rotate(360deg) scale(1.2);
+        opacity: 0;
+    }
+}
+
+.mensaje { 
+    position:fixed; top:20%; left:50%; transform:translateX(-50%); 
+    font-size:2em; color:#ff99cc; opacity:0; animation: fadeInOut 5s forwards; 
+}
+
+@keyframes fadeInOut {
+    0%{opacity:0; transform:translateY(20px);}
+    50%{opacity:1; transform:translateY(0);}
+    100%{opacity:0; transform:translateY(-20px);}
+}

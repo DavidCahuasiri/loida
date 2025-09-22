@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Recuerdos 💖</title>
+    <link rel="stylesheet" href="css/recuerdos.css">
+</head>
+<body>
+    <div class="galeria-container">
+        <h1>💞 Nuestros Recuerdos 💞</h1>
+        <p>Haz click en una foto para verla más grande</p>
+        <div class="galeria">
+            <img src="assets/img/recuerdo1.jpg" alt="Recuerdo 1">
+            <img src="assets/img/recuerdo2.jpg" alt="Recuerdo 2">
+            <img src="assets/img/recuerdo3.jpg" alt="Recuerdo 3">
+            <img src="assets/img/recuerdo4.jpg" alt="Recuerdo 4">
+        </div>
+    </div>
+
+    <!-- Modal para imagen ampliada -->
+    <div id="modal" class="modal">
+        <span class="cerrar">&times;</span>
+        <img class="modal-contenido" id="imgModal">
+        <div id="caption"></div>
+    </div>
+
+    <button id="volverBtn">🔙 Volver</button>
+
+    <script src="js/recuerdos.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronómetro del Amor 💖</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Fondo principal -->
+    <div class="background"></div>
+
+    <!-- Contenedor principal -->
+    <div class="container">
+        <h1>💘 Nuestro Amor 💘</h1>
+        <p id="contador">Calculando tiempo...</p>
+        <p id="diasImportantes"></p>
+
+        <!-- Botones principales -->
+        <div class="botones">
+            <button id="universoBtn">🌌 Crear tu Universo</button>
+            <button id="cartaBtn">💌 Abrir Carta de Amor</button>
+            <button id="galeriaBtn">📸 Ver Galería de Recuerdos</button>
+            <button id="florBtn">🌼 Ver Flor Amarilla</button> 
+        </div>
+    </div>
+
+    <!-- Animaciones flotantes -->
+    <div id="hearts"></div>
+    <div id="petals"></div>
+    <div id="confetti"></div>
+    <div id="particles"></div>
+
+    <!-- Música automática -->
+    <audio id="music" autoplay loop>
+        <source src="assets/music/love-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Script principal -->
+    <script src="js/script.js"></script>
+
+    <!-- Botón abrir Universo -->
+    <script>
+        document.getElementById("universoBtn").addEventListener("click", () => {
+            const newWindow = window.open("universo.html", "_blank");
+            if (!newWindow) {
+                alert("Tu navegador bloqueó la ventana. Permite pop-ups para abrir el universo.");
+            }
+        });
+    </script>
+
+    <!-- Botón abrir Carta de Amor -->
+    <script>
+        document.getElementById("cartaBtn").addEventListener("click", () => {
+            const newWindow = window.open("carta.html", "_blank");
+            if (!newWindow) {
+                alert("Tu navegador bloqueó la ventana. Permite pop-ups para abrir la carta.");
+            }
+        });
+    </script>
+
+    <!-- Botón abrir Galería de Recuerdos -->
+    <script>
+        document.getElementById("galeriaBtn").addEventListener("click", () => {
+            const newWindow = window.open("recuerdos.html", "_blank");
+            if (!newWindow) {
+                alert("Tu navegador bloqueó la ventana. Permite pop-ups para abrir la galería.");
+            }
+        });
+    </script>
+
+    <!-- Botón abrir Flor Amarilla -->
+    <script>
+        document.getElementById("florBtn").addEventListener("click", () => {
+            const newWindow = window.open("flor.html", "_blank");
+            if (!newWindow) {
+                alert("Tu navegador bloqueó la ventana. Permite pop-ups para abrir la flor.");
+            }
+        });
+    </script>
+</body>
+</html>

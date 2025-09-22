@@ -1,0 +1,97 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: radial-gradient(circle, #1a001a, #000000);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.galeria-container h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 15px rgba(255, 102, 153, 0.7);
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.galeria img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff6699;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    padding-top: 60px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.9);
+}
+
+.modal-contenido {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff99cc;
+    animation: zoom 0.5s;
+}
+
+@keyframes zoom {
+    from {transform: scale(0);}
+    to {transform: scale(1);}
+}
+
+.cerrar {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #ff3366;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#caption {
+    margin: 20px;
+    font-size: 1.2em;
+}
+
+/* Botón volver */
+#volverBtn {
+    margin-top: 30px;
+    padding: 10px 25px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 20px;
+    background: #ff3366;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#volverBtn:hover {
+    background: #ff6699;
+    transform: scale(1.05);
+}
